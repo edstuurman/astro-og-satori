@@ -1,0 +1,73 @@
+{
+  "name": "astro-og-satori",
+  "version": "1.0.0",
+  "description": "Build-time Open Graph social card generator and Astro integration powered by Satori, Resvg, and optional Sharp compression with a content-addressed disk cache.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Ed Stuurman",
+    "url": "https://www.stuurman.com"
+  },
+  "homepage": "https://github.com/edstuurman/astro-og-satori#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edstuurman/astro-og-satori.git"
+  },
+  "bugs": {
+    "url": "https://github.com/edstuurman/astro-og-satori/issues"
+  },
+  "keywords": [
+    "astro",
+    "withastro",
+    "astro-integration",
+    "open-graph",
+    "og-image",
+    "satori",
+    "resvg",
+    "sharp",
+    "social-card",
+    "twitter-card",
+    "png",
+    "jpeg",
+    "webp"
+  ],
+  "peerDependencies": {
+    "satori": ">=0.10.0",
+    "@resvg/resvg-js": ">=2.6.0",
+    "sharp": ">=0.33.0",
+    "astro": ">=4.0.0",
+    "@fontsource/inter": ">=5.0.0"
+  },
+  "peerDependenciesMeta": {
+    "sharp": {
+      "optional": true
+    },
+    "astro": {
+      "optional": true
+    },
+    "@fontsource/inter": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./astro": {
+      "types": "./src/astro.d.ts",
+      "import": "./src/astro.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
