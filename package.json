@@ -1,6 +1,6 @@
 {
   "name": "astro-og-satori",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build-time Open Graph social card generator and Astro integration powered by Satori, Resvg, and optional Sharp compression with a content-addressed disk cache.",
   "type": "module",
   "license": "MIT",
@@ -29,7 +29,9 @@
     "twitter-card",
     "png",
     "jpeg",
-    "webp"
+    "webp",
+    "seo",
+    "images"
   ],
   "peerDependencies": {
     "satori": ">=0.10.0",
